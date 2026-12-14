@@ -45,7 +45,7 @@ Each skill is a focused, well-structured prompt designed to guide AI agents (lik
 | **[author-style-guide](skills/author-style-guide/)** | Analyze writing samples, interview the author, and create a reusable guide covering core voice rules, audience and channel registers, and positioning |
 | **[cold-start-audit](skills/cold-start-audit/)** | Audit standalone writing, specifications, runbooks, prompts, and instructions for context their intended consumers were never given |
 | **[code-map](skills/code-map/)** | Generate AI-optimized YAML code maps (`.codemap.yaml`) that help AI agents quickly understand repository structure and navigate codebases efficiently |
-| **[code-scorecard](docs/code-scorecard.md)** (external) | CodeTestament scorecards for .NET, JS/TS and the Python preview; installed as the separate `codetestament` plugin |
+| **[code-scorecard](docs/code-scorecard.md)** (external) | CodeTestament scorecards for .NET, JS/TS, Python and Rust; installed as the separate `codetestament` plugin |
 | **[content-voice-audit](skills/content-voice-audit/)** | Run a read-only editorial audit for AI-sounding cadence, weak evidence, formulaic phrasing, and thin structure |
 | **[content-voice-revision](skills/content-voice-revision/)** | Revise selected long-form content from audit findings while preserving the author's voice and requiring real evidence |
 | **[feature-writer](skills/feature-writer/)** | Write comprehensive feature implementations with proper architecture, testing, and documentation |
