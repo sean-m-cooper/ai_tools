@@ -4,12 +4,12 @@ The canonical skill, helper scripts, compatibility records, tests and evaluation
 now live with the analyzers in the CodeTestament repository. This repository keeps
 a pinned marketplace reference, not another copy of the implementation.
 
-- [Canonical skill](https://github.com/sean-m-cooper/CodeTestament/tree/cd969b10496aa02b825073ed6fff0e8b4a8e7787/skills/code-scorecard/SKILL.md)
-- [Installation and maintenance](https://github.com/sean-m-cooper/CodeTestament/tree/cd969b10496aa02b825073ed6fff0e8b4a8e7787/docs/scorecard-skill.md)
-- [Scoring and output guide](https://github.com/sean-m-cooper/CodeTestament/tree/cd969b10496aa02b825073ed6fff0e8b4a8e7787/docs/code-scorecard.md)
-- [Compatibility manifest](https://github.com/sean-m-cooper/CodeTestament/tree/cd969b10496aa02b825073ed6fff0e8b4a8e7787/skills/code-scorecard/compatibility.json)
+- [Canonical skill](https://github.com/sean-m-cooper/CodeTestament/tree/8010f44af36a90d992707957df8c716a0b073dec/skills/code-scorecard/SKILL.md)
+- [Installation and maintenance](https://github.com/sean-m-cooper/CodeTestament/tree/8010f44af36a90d992707957df8c716a0b073dec/docs/scorecard-skill.md)
+- [Scoring and output guide](https://github.com/sean-m-cooper/CodeTestament/tree/8010f44af36a90d992707957df8c716a0b073dec/docs/code-scorecard.md)
+- [Compatibility manifest](https://github.com/sean-m-cooper/CodeTestament/tree/8010f44af36a90d992707957df8c716a0b073dec/skills/code-scorecard/compatibility.json)
 
-Pinned source commit: `cd969b10496aa02b825073ed6fff0e8b4a8e7787`. GitHub was renamed to
+Pinned source commit: `8010f44af36a90d992707957df8c716a0b073dec`. GitHub was renamed to
 `sean-m-cooper/CodeTestament` on 2026-10-29. The pinned source commit has been pushed.
 
 ## Installation
@@ -28,12 +28,14 @@ copy. Updating ai-tools alone does not install CodeTestament. Other agent hosts
 should load the canonical `skills/code-scorecard/SKILL.md`; copy its whole folder
 when installing skills manually.
 
-Plugin **0.5.0** defaults to published NuGet `CodeTestament.Scorecard@2.4.6`
+Plugin **0.5.1** defaults to published NuGet `CodeTestament.Scorecard@2.5.0`
 for .NET, `codetestament@0.8.0` for JS/TS, Python (adapter `0.15.0`) and Rust (adapter `0.1.0`). Fresh registry
 installs are verified without local archives. Update the marketplace and plugin,
 then reload the host to replace an older cached installation. Existing exact pins, CMAI annotations and
 historical evidence keep the same compatibility rules. Python remains a partial assessment with at most two scored dimensions;
 Error Handling stays unscored.
+
+For SDK-style .NET projects, pass the exact installed SDK with `--dotnet-sdk` when running the skill helper. If the repository pins an unavailable SDK, the skill supports a temporary pin in a disposable checkout.
 
 The .NET 2.4.2 release fixes authenticated candidate-package inspection for private NuGet feeds, including AWS CodeArtifact setups. Use the same NuGet identity as the project restore; the skill includes private-feed troubleshooting guidance.
 
