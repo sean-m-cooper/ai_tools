@@ -4,12 +4,12 @@ The canonical skill, helper scripts, compatibility records, tests and evaluation
 now live with the analyzers in the CodeTestament repository. This repository keeps
 a pinned marketplace reference, not another copy of the implementation.
 
-- [Canonical skill](https://github.com/sean-m-cooper/CodeTestament/tree/85eeca9f102ca9f26f7dadc8d871bbc1db1b3003/skills/code-scorecard/SKILL.md)
-- [Installation and maintenance](https://github.com/sean-m-cooper/CodeTestament/tree/85eeca9f102ca9f26f7dadc8d871bbc1db1b3003/docs/scorecard-skill.md)
-- [Scoring and output guide](https://github.com/sean-m-cooper/CodeTestament/tree/85eeca9f102ca9f26f7dadc8d871bbc1db1b3003/docs/code-scorecard.md)
-- [Compatibility manifest](https://github.com/sean-m-cooper/CodeTestament/tree/85eeca9f102ca9f26f7dadc8d871bbc1db1b3003/skills/code-scorecard/compatibility.json)
+- [Canonical skill](https://github.com/sean-m-cooper/CodeTestament/tree/351e32e21a8023b04d27731c6ad81f3c1478b3b5/skills/code-scorecard/SKILL.md)
+- [Installation and maintenance](https://github.com/sean-m-cooper/CodeTestament/tree/351e32e21a8023b04d27731c6ad81f3c1478b3b5/docs/scorecard-skill.md)
+- [Scoring and output guide](https://github.com/sean-m-cooper/CodeTestament/tree/351e32e21a8023b04d27731c6ad81f3c1478b3b5/docs/code-scorecard.md)
+- [Compatibility manifest](https://github.com/sean-m-cooper/CodeTestament/tree/351e32e21a8023b04d27731c6ad81f3c1478b3b5/skills/code-scorecard/compatibility.json)
 
-Pinned source commit: `85eeca9f102ca9f26f7dadc8d871bbc1db1b3003`. GitHub was renamed to
+Pinned source commit: `351e32e21a8023b04d27731c6ad81f3c1478b3b5`. GitHub was renamed to
 `sean-m-cooper/CodeTestament` on 2026-10-29. The pinned source commit has been pushed.
 
 ## Installation
@@ -28,10 +28,11 @@ copy. Updating ai-tools alone does not install CodeTestament. Other agent hosts
 should load the canonical `skills/code-scorecard/SKILL.md`; copy its whole folder
 when installing skills manually.
 
-Plugin **0.6.0** selects the final public npm release `codetestament@0.9.11`
+Plugin **0.6.1** selects the final public npm release `codetestament@0.9.11`
 for JS/TS, Python (adapter `0.27.0`) and Rust (adapter `0.1.0`).
-The .NET default is NuGet `CodeTestament.Scorecard@2.5.1`. Update the marketplace
+The .NET default is NuGet `CodeTestament.Scorecard@2.5.2`. Update the marketplace
 and plugin, then reload the host. Existing exact repository pins still apply.
+Use a fresh .NET baseline for the framework release-line dependency policy.
 
 Python now supports all nine dimensions. Only dimensions with enough evidence
 contribute to the mean. Use Python 3.12 and start a fresh baseline for
