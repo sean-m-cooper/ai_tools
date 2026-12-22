@@ -17,7 +17,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/sean-m-cooper/CodeTestament.git",
-        "sha": "8010f44af36a90d992707957df8c716a0b073dec"
+        "sha": "85eeca9f102ca9f26f7dadc8d871bbc1db1b3003"
       },
       "description": "CodeTestament code-scorecard skill, maintained with its .NET, JS/TS, Python and Rust analyzers.",
       "policy": {
